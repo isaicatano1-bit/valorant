@@ -1,0 +1,139 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Barlow', sans-serif;
+    color: #ece8e1;
+    overflow-x: hidden;
+    background-color: #0f1923;
+}
+
+.header-principal {
+    width: 100%;
+    padding: 30px 0;
+    text-align: center;
+    position: relative; /* Para que esté por encima del video */
+    z-index: 10;
+}
+
+.logo-valorant {
+    font-family: 'Anton', sans-serif; /* Usamos la fuente gruesa que cargamos antes */
+    font-size: 5rem;                 /* Tamaño grande */
+    color: #ff4655;                  /* Rojo oficial */
+    text-transform: uppercase;
+    letter-spacing: 15px;            /* Espaciado entre letras estilo Riot */
+    margin: 0;
+    text-shadow: 3px 3px 0px #0f1923, 6px 6px 0px rgba(255, 70, 85, 0.2);
+}
+
+/*  línea */
+.header-principal::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #ece8e1;
+    margin: 10px auto 0;
+}
+
+/* VIDEO */
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -2;
+}
+
+#bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.capa-oscura {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 25, 35, 0.75); /* Oscurece el video para legibilidad */
+    z-index: -1;
+}
+
+
+.contenedor-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 100px 8%;
+    min-height: 100vh;
+}
+
+/* TEXTO IZQUIERDA */
+.columna-izquierda {
+    flex: 0 1 55%;
+    padding-right: 40px;
+    border-left: 4px solid #ff4655; /* Detalle estético rojo */
+    padding-left: 20px;
+}
+
+.columna-izquierda p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+
+.columna-derecha {
+    flex: 0 1 35%;
+}
+
+.tarjeta-agente {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.tarjeta-agente img {
+    width: 100%;
+    height: auto;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.info-agente {
+    text-align: center;
+}
+
+.info-agente h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.5rem;
+    color: #ff4655;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.resaltado {
+    color: #ff4655;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+    background: #ff4655;
+    color: #0f1923;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
